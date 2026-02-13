@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Danny's Valentine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Mega:wght@900&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Space Mono', monospace;
+        background-color: #f0f0f0;
+        overflow-x: hidden;
+      }
+      .font-mega {
+        font-family: 'Lexend Mega', sans-serif;
+      }
+      .font-gothic {
+        font-family: 'UnifrakturMaguntia', cursive;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 12px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #000;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #ff90e8;
+        border: 3px solid #000;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #b592fd;
+      }
+      
+      .neo-shadow {
+        box-shadow: 8px 8px 0px 0px #000;
+      }
+      .neo-shadow-hover:hover {
+        box-shadow: 4px 4px 0px 0px #000;
+        transform: translate(4px, 4px);
+      }
+      .neo-shadow-active:active {
+        box-shadow: 0px 0px 0px 0px #000;
+        transform: translate(8px, 8px);
+      }
+
+      @keyframes marquee {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+      }
+      .animate-marquee {
+        animation: marquee 10s linear infinite;
+      }
+
+      @keyframes slideIn {
+        0% { opacity: 0; transform: translateY(20px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      .animate-slide-in {
+        animation: slideIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+      }
+      .animate-float {
+        animation: float 3s ease-in-out infinite;
+      }
+
+      /* Staggered Animations */
+      .stagger-1 { animation-delay: 100ms; opacity: 0; animation-fill-mode: forwards; }
+      .stagger-2 { animation-delay: 200ms; opacity: 0; animation-fill-mode: forwards; }
+      .stagger-3 { animation-delay: 300ms; opacity: 0; animation-fill-mode: forwards; }
+      .stagger-4 { animation-delay: 400ms; opacity: 0; animation-fill-mode: forwards; }
+      .stagger-5 { animation-delay: 500ms; opacity: 0; animation-fill-mode: forwards; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "canvas-confetti": "https://esm.sh/canvas-confetti@1.9.2"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
